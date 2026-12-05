@@ -113,193 +113,172 @@ https://shtvgo-prod.gcdn.co/bpk-tv/COLORSTamilHD/output/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=c5261f30f630483e83ca4d5239cbd4b6:24704616ade384abae6cebc7e62c6c80
 https://shtvgo-prod.gcdn.co/bpk-tv/SunTV/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="134" tvg-chno="134" ch-number="134" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/134_1920x1080_HTV.png",Sun Music
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ed89bf895a514836bc3235042b1cba80:804a3b2bbc0e9b3ba4db96889349e81b
-#EXTINF:-1 tvg-id="134" tvg-chno="134" ch-number="134" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/134_1920x1080_HTV.png",Sun Music
 https://shtvgo-prod.gcdn.co/bpk-tv/SunMusic/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="135" tvg-chno="135" ch-number="135" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/135_1920x1080_HTV.png",Vijay TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c496a02d46f544579384af6834469cd7:c32bb1120a1e9acc6ffbbca374f0a899
-#EXTINF:-1 tvg-id="135" tvg-chno="135" ch-number="135" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/135_1920x1080_HTV.png",Vijay TV
 https://shtvgo-prod.gcdn.co/bpk-tv/VijayTV/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="137" tvg-chno="137" ch-number="137" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/137_1920x1080_HTV.png",Zee Thirai
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c584a57a5edc44e1b9e58047019a6c95:14c86305c458b457a91affeffec3bcff
-#EXTINF:-1 tvg-id="137" tvg-chno="137" ch-number="137" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/137_1920x1080_HTV.png",Zee Thirai
 https://shtvgo-prod.gcdn.co/bpk-tv/ZeeThirai/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="138" tvg-chno="138" ch-number="138" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/138_1920x1080_HTV.png",Zee Tamil
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=47dde0640e614122a874b78be75ea286:e33fdb7f39f5322f14b82f4abdb192e2
-#EXTINF:-1 tvg-id="138" tvg-chno="138" ch-number="138" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/138_1920x1080_HTV.png",Zee Tamil
 https://shtvgo-prod.gcdn.co/bpk-tv/ZeeTamil/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="139" tvg-chno="139" ch-number="139" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/139_1920x1080_HTV.png",Asianet
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=32233523503442728319f13e66eabe1d:9176ac4e76ce299db6e5d86dd7efac88
-#EXTINF:-1 tvg-id="139" tvg-chno="139" ch-number="139" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/139_1920x1080_HTV.png",Asianet
 https://shtvgo-prod.gcdn.co/bpk-tv/Asianet/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="140" tvg-chno="140" ch-number="140" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png",Asianet Movies
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=edd61b87c5444c63a5f503e6f7cf3de3:e72283be311aa6c5175be86862d96eb3
-#EXTINF:-1 tvg-id="140" tvg-chno="140" ch-number="140" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png",Asianet Movies
 https://shtvgo-prod.gcdn.co/bpk-tv/AsianetMov/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="143" tvg-chno="143" ch-number="143" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/143_1920x1080_HTV.png",ANC
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5fb01414e3464af4a2683cf7847a2ab0:4faf90b7e72e099c871558754f23fa3a
-#EXTINF:-1 tvg-id="143" tvg-chno="143" ch-number="143" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/143_1920x1080_HTV.png",ANC
 https://shtvgo-prod.gcdn.co/bpk-tv/ANC/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="145" tvg-chno="145" ch-number="145" group-title="Movies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/145_1920x1080_HTV.png",Cinema One Global
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6953b6ee83a94ee6bf9bd3f9a0b41785:58568b1209a5c44b596af7ebd49029a4
-#EXTINF:-1 tvg-id="145" tvg-chno="145" ch-number="145" group-title="Movies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/145_1920x1080_HTV.png",Cinema One Global
 https://shtvgo-prod.gcdn.co/bpk-tv/CinemaOne/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="152" tvg-chno="152" ch-number="152" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/152_1920x1080_HTV.png",TV5Monde Asie
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7444d9d4f4c441e4a9636b4a06822d1e:95e1b9d523beca239ff7c5e74df5f652
-#EXTINF:-1 tvg-id="152" tvg-chno="152" ch-number="152" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/152_1920x1080_HTV.png",TV5Monde Asie
 https://shtvgo-prod.gcdn.co/bpk-tv/TV5MONDEAsieHD/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="153" tvg-chno="153" ch-number="153" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/153_1920x1080_HTV.png",DW English
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ab3236dbe1be474983feeaddc16be232:1a9c9159b431050742eabe21e37d12af
-#EXTINF:-1 tvg-id="153" tvg-chno="153" ch-number="153" group-title="International/Ethnic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/153_1920x1080_HTV.png",DW English
 https://shtvgo-prod.gcdn.co/bpk-tv/DW/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="201" tvg-chno="201" ch-number="201" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/201_1920x1080_HTV.png",Hub Sports 1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42a10a01419642de97ee025db907fccd:04173eabe97faf32a1697878f5bdb156
-#EXTINF:-1 tvg-id="201" tvg-chno="201" ch-number="201" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/201_1920x1080_HTV.png",Hub Sports 1
 https://shtvgo-prod.gcdn.co/bpk-tv/HubSports1HDnew1/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="202" tvg-chno="202" ch-number="202" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/202_1920x1080_HTV.png",Hub Sports 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd72f19fac0c441b808996ea993d06d2:8f0be65b978ef60062b4c7dabb226a1d
-#EXTINF:-1 tvg-id="202" tvg-chno="202" ch-number="202" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/202_1920x1080_HTV.png",Hub Sports 2
 https://shtvgo-prod.gcdn.co/bpk-tv/HubSports2HD/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="203" tvg-chno="203" ch-number="203" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/203_1920x1080_HTV.png",Hub Sports 3
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6cfb926f22184132a35ebf76f19595f1:ef9c426de14abc376edc1656c47875e6
-#EXTINF:-1 tvg-id="203" tvg-chno="203" ch-number="203" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/203_1920x1080_HTV.png",Hub Sports 3
 https://shtvgo-prod.gcdn.co/bpk-tv/HubSports3HDNEW/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="204" tvg-chno="204" ch-number="204" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/204_1920x1080_HTV.png",Hub Sports 4
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=9a29d4f3b6e540b3aa2f36927c01b6f4:57b670b45b5cb453a9f48fa975b702c1
-#EXTINF:-1 tvg-id="204" tvg-chno="204" ch-number="204" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/204_1920x1080_HTV.png",Hub Sports 4
 https://shtvgo-prod.gcdn.co/bpk-tv/HubSports4HDnew/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="205" tvg-chno="205" ch-number="205" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/205_1920x1080_HTV.png",Hub Sports 5
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14d1d427e8144c7b80cd5a8a6b9aa5e3:b3992507b4df8956717e3d5d798b7ab0
-#EXTINF:-1 tvg-id="205" tvg-chno="205" ch-number="205" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/205_1920x1080_HTV.png",Hub Sports 5
 https://shtvgo-prod.gcdn.co/bpk-tv/HubSports5HD/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="206" tvg-chno="206" ch-number="206" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/206_1920x1080_HTV.png",Hub Sports 6
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0bed9555084b4eaa9bfea62c3ca52871:ccac45f8beaf3eb8aafbd934d1791584
-#EXTINF:-1 tvg-id="206" tvg-chno="206" ch-number="206" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/206_1920x1080_HTV.png",Hub Sports 6
 https://shtvgo-prod.gcdn.co/bpk-tv/HubSports6/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="207" tvg-chno="207" ch-number="207" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/207_1920x1080_HTV.png",Hub Sports 7
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=16f39f24603a4b9ea70fa22d91f55d29:bab7601e930f1d08ccfa005548dbbace
-#EXTINF:-1 tvg-id="207" tvg-chno="207" ch-number="207" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/207_1920x1080_HTV.png",Hub Sports 7
 https://shtvgo-prod.gcdn.co/bpk-tv/HubSports7/output/manifest.mpd
 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=760126fc9c2640f8b32e647c0f43fa09:f139ce2dd6ebe611388fa8e175e99baf
-#EXTINF:-1 tvg-id="208" tvg-chno="208" ch-number="208" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/207_1920x1080_HTV.png",Hub Sports 8
-https://shtvgo-prod.gcdn.co/bpk-tv/HubSports8/output/manifest.mpd
-
+#EXTINF:-1 tvg-id="209" tvg-chno="209" ch-number="209" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/209_1920x1080_HTV.png",SPOTV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a9b08ce3328f467dac1c6ff03b4cf358:499e104ca0c44ebc78d601094001cd67
-#EXTINF:-1 tvg-id="209" tvg-chno="209" ch-number="209" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/209_1920x1080_HTV.png",SPOTV
 https://shtvgo-prod.gcdn.co/bpk-tv/SPOTVNEW/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="210" tvg-chno="210" ch-number="210" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/210_1920x1080_HTV.png",SPOTV2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a3fab992070540f69551d9497a1499ab:6c48e33896b10978099f81ca0b454aff
-#EXTINF:-1 tvg-id="210" tvg-chno="210" ch-number="210" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/210_1920x1080_HTV.png",SPOTV2
 https://shtvgo-prod.gcdn.co/bpk-tv/SPOTV2NEW/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="211" tvg-chno="211" ch-number="211" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/211_1920x1080_HTV.png",beIN Sports 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e9a4d58a8bb48019ec1589df652dd2b:8b1ba8fdf2c1a141322cd18564973bd4
-#EXTINF:-1 tvg-id="211" tvg-chno="211" ch-number="211" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/211_1920x1080_HTV.png",beIN Sports 2
 https://shtvgo-prod.gcdn.co/bpk-tv/BeINSportsHD2/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="213" tvg-chno="213" ch-number="213" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/213_1920x1080_HTV.png",beIN Sports
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=4c4b013320654277a19df8f14b80b6c5:4751e8a9d798c2a1e1c581f179771f48
-#EXTINF:-1 tvg-id="213" tvg-chno="213" ch-number="213" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/213_1920x1080_HTV.png",beIN Sports
 https://shtvgo-prod.gcdn.co/bpk-tv/BeINSportsHD/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="214" tvg-chno="214" ch-number="214" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/214_1920x1080_HTV.png",beIN Sports 3
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8b328f4b7bd4ac5966f8a7d434536b7:9354e572eaedf7b9481cbe30776ae781
-#EXTINF:-1 tvg-id="214" tvg-chno="214" ch-number="214" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/214_1920x1080_HTV.png",beIN Sports 3
 https://shtvgo-prod.gcdn.co/bpk-tv/BeINSports3NEW/output/manifest.mpd
 
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b6addeb1135a4279b917e35c26d5b0f5:7f5599f34b2a49e23f98045a5a0f512a
-#EXTINF:-1 tvg-id="215" tvg-chno="215" ch-number="215" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/215_1920x1080_HTV.png",beIN Sports 4
-https://shtvgo-prod.gcdn.co/bpk-tv/BeINSports4/output/manifest.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=7f8252e59f9b439cb89cb8628ced2443:4faba8fd3d200f9825dc29ca98d97e33
-#EXTINF:-1 tvg-id="216" tvg-chno="216" ch-number="216" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/216_1920x1080_HTV.png",beIN Sports 5
-https://shtvgo-prod.gcdn.co/bpk-tv/BeINSports5/output/manifest.mpd
-
+#EXTINF:-1 tvg-id="221" tvg-chno="221" ch-number="221" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/221_1920x1080_HTV.png",Hub Premier 1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9df2aa9c4974ed3bbf0730defad68fe:0cac792b5d5ef9ffb24e324a52c3da0b
-#EXTINF:-1 tvg-id="221" tvg-chno="221" ch-number="221" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/221_1920x1080_HTV.png",Hub Premier 1
 https://shtvgo-prod.gcdn.co/bpk-tv/HubPremier1/output/manifest.mpd
 
+#EXTINF:-1 tvg-id="222" tvg-chno="222" ch-number="222" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/222_1920x1080_HTV.png",Hub Premier 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=17e9c5d34f514dd3bce90fcc7deaeaa6:ab86716fe05961647a3713243e95dcd2
-#EXTINF:-1 tvg-id="222" tvg-chno="222" ch-number="222" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/222_1920x1080_HTV.png",Hub Premier 2
 https://shtvgo-prod.gcdn.co/bpk-tv/HubPremier2/output/manifest.mpd
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -329,27 +308,6 @@ https://shtvgo-prod.gcdn.co/bpk-tv/HubPremier5/output/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=ecd1e866cc4e4bb1a230dda645081865:edaf41fe7af1249eef03bfac6e9ab632
 #EXTINF:-1 tvg-id="226" tvg-chno="226" ch-number="226" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/226_1920x1080_HTV.png",Hub Premier 6
 https://shtvgo-prod.gcdn.co/bpk-tv/HubPremier6/output/manifest.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8453cc1161814eaab26bca37dc85e360:72c9a9cad5387966e5715eee5cc1a94b
-#EXTINF:-1 tvg-id="228" tvg-chno="228" ch-number="228" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/228_1920x1080_HTV.png",Hub Premier 8
-https://shtvgo-prod.gcdn.co/bpk-tv/HubPremier8/output/manifest.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e695f8c65d74c6a9827a2e35367c086:decde9976ea76d1a91f91d9bf068f413
-#EXTINF:-1 tvg-id="251" tvg-chno="251" ch-number="251" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/251_1920x1080_HTV.png",FIFA World Cup Channel 1
-https://shtvgo-prod.gcdn.co/bpk-tv/FIFAWCCh1/output/manifest.mpd
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6e947fce17d642db9c1a0c45bf718011:dd096e4212597bb1948a78e12490a2ef
-#EXTINF:-1 tvg-id="252" tvg-chno="252" ch-number="252" group-title="Sports" tvg-logo="https://poster.starhubgo.com/Linear_channels2/252_1920x1080_HTV.png",FIFA World Cup Channel 2
-https://shtvgo-prod.gcdn.co/bpk-tv/FIFAWCCh2/output/manifest.mpd
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
